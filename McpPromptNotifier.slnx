@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/McpPromptNotifier/McpPromptNotifier.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/McpPromptNotifier.Tests/McpPromptNotifier.Tests.csproj" />
+  </Folder>
+</Solution>

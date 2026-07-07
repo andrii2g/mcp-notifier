@@ -1,1 +1,6 @@
 PLAN.md
+/src/McpPromptNotifier/obj
+/.dotnet-home/.dotnet
+/.vs/McpPromptNotifier.slnx/FileContentIndex
+/tests/McpPromptNotifier.Tests/bin/Debug/net10.0
+/tests/McpPromptNotifier.Tests/obj
